@@ -1,0 +1,10 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap");
+@import "tailwindcss";
+@import "./styles/base.css";
+@import "./styles/catalog.css";
+@import "./styles/panels.css";
+@import "./styles/responsive.css";
+@import "./styles/refinements.css";
+@import "./styles/transpace.css";
+@import "./styles/emerald-theme.css";
+@import "./styles/tp-polish.css";
