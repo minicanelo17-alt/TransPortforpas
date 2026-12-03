@@ -54,8 +54,8 @@
   z-index: 1;
   overflow: hidden;
   transform: translateX(-50%);
-  border-top: 2px solid rgba(166, 255, 107, 0.38);
-  border-bottom: 2px solid rgba(166, 255, 107, 0.38);
+  border-top: 2px solid rgba(166, 255, 107, 0.16);
+  border-bottom: 2px solid rgba(166, 255, 107, 0.16);
   background: #0b1f16;
   pointer-events: none;
 }
@@ -71,7 +71,7 @@
 .tp-rear-panel-scrim {
   position: absolute;
   inset: 0;
-  background: rgba(8, 26, 18, 0.12);
+  background: linear-gradient(180deg, rgba(4, 16, 11, 0.62), rgba(4, 16, 11, 0.54) 50%, rgba(4, 16, 11, 0.65));
 }
 .tp-rear-panel-glow {
   display: none;
