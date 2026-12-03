@@ -34,11 +34,11 @@
   background: linear-gradient(180deg, transparent 60%, rgba(7, 25, 18, 0.2)) !important;
 }
 
-/* Заднее полотно обрамляет основное сверху, по бокам и снизу. */
+/* Заднее полотно — полноширинная полоса, передняя карточка расположена внутри. */
 .emerald-double-canvas-wrap {
   position: relative;
   isolation: isolate;
-  padding: 36px 36px 56px !important;
+  padding: 14px 48px 14px !important;
 }
 .emerald-double-canvas-wrap .search-hero.emerald-map-hero {
   position: relative;
@@ -47,13 +47,16 @@
 
 .tp-rear-panel {
   position: absolute;
-  inset: 0;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  width: 100vw;
   z-index: 1;
   overflow: hidden;
-  border-radius: 28px;
-  border: 1px solid rgba(166, 255, 107, 0.34);
+  transform: translateX(-50%);
+  border-top: 2px solid rgba(166, 255, 107, 0.38);
+  border-bottom: 2px solid rgba(166, 255, 107, 0.38);
   background: #0b1f16;
-  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38);
   pointer-events: none;
 }
 .tp-rear-panel-img {
@@ -68,27 +71,19 @@
 .tp-rear-panel-scrim {
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgba(8, 26, 18, 0.3), rgba(8, 26, 18, 0.13) 45%, rgba(8, 26, 18, 0.44));
+  background: rgba(8, 26, 18, 0.12);
 }
 .tp-rear-panel-glow {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(180deg, rgba(166, 255, 107, 0.1), transparent 28%, transparent 75%, rgba(166, 255, 107, 0.08));
+  display: none;
 }
 @media (max-width: 900px) {
   .emerald-double-canvas-wrap {
-    padding: 26px 24px 44px !important;
-  }
-  .tp-rear-panel {
-    border-radius: 23px;
+    padding: 12px 28px !important;
   }
 }
 @media (max-width: 760px) {
   .emerald-double-canvas-wrap {
-    padding: 16px 12px 32px !important;
-  }
-  .tp-rear-panel {
-    border-radius: 20px;
+    padding: 10px 12px !important;
   }
 }
 
