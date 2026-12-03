@@ -24,7 +24,7 @@ import {
   UsersRound,
   Zap,
 } from "lucide-react";
-import { HERO_VIDEO_POSTER } from "@/lib/hero-bg";
+import { HERO_BACKDROP } from "@/lib/hero-bg";
 import {
   CITIES,
   CITY_LANDMARKS,
@@ -374,11 +374,11 @@ export default function SearchHero({
   return (
     <>
       <div className="emerald-double-canvas-wrap">
-        {/* Заднее полотно: продолжение основного, ограничено шириной контейнера */}
+        {/* Отдельное заднее полотно видно сверху, с боков и снизу основного. */}
         <div className="tp-rear-panel" aria-hidden="true">
           <img
             className="tp-rear-panel-img"
-            src={HERO_VIDEO_POSTER}
+            src={HERO_BACKDROP}
             alt=""
             loading="eager"
             decoding="async"
@@ -386,12 +386,6 @@ export default function SearchHero({
           />
           <span className="tp-rear-panel-scrim" />
           <span className="tp-rear-panel-glow" />
-          <span className="tp-rear-panel-badge">
-            <MapPin size={13} />
-            <b>Живой город</b>
-            <i>·</i>
-            <span>поездки 24/7</span>
-          </span>
         </div>
 
         {/* Верхнее чёткое стеклянное полотно мегаполиса в тонкой рамке */}
